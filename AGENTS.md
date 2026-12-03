@@ -1,7 +1,7 @@
 # AGENTS.md — Normas y procedimientos del proyecto Digitalización 4.º ESO
 
-> **Versión de estas normas:** 1.7.1  
-> **Última actualización:** 23/11/2026  
+> **Versión de estas normas:** 1.8.0  
+> **Última actualización:** 03/12/2026  
 > **Estado:** Documento vivo; revisar y ampliar cuando cambie el procedimiento.
 
 ## 1. Propósito y alcance
@@ -321,21 +321,43 @@ La CPU ejecuta instrucciones mediante circuitos.
 <!-- IMAGEN: img/funcionamiento-cpu.png | TITULO: Interior de una CPU | POSICION: DESPUES -->
 ```
 
-- El generador reconoce `IMAGEN:` con ruta relativa dentro de `img/`; admite PNG, JPEG y WebP; `TITULO` y `POSICION` son opcionales.
+- El generador reconoce `IMAGEN:` con ruta relativa dentro de `img/`; admite PNG, JPEG, WebP y SVG; `TITULO` y `POSICION` son opcionales.
 - `POSICION: DESPUES` (por defecto) termina primero las diapositivas de texto pendientes y agrega la imagen a continuación. `POSICION: ANTES` crea la diapositiva de imagen antes del texto pendiente en ese punto del documento.
 - Si se necesita una imagen **después de la segunda diapositiva de un apartado**, insertar la marca en el Markdown **tras el fragmento concreto que termina esa segunda unidad**. La posición se ancla al contenido, no al número global de diapositiva; no prometer posiciones numéricas fijas tras cambios del texto.
 - Cada imagen ocupa una diapositiva propia con título y ajuste de tamaño proporcional, tanto en HTML como en PPTX.
 - La imagen debe existir antes de generar; si no existe o la marca es inválida, informar del error y no afirmar que la presentación está actualizada.
 - La huella de origen incorpora los bytes de imágenes realmente referenciadas: al cambiar una imagen usada, se actualiza la presentación; una imagen no referenciada no debe obligar a regenerar.
 - Las imágenes de apartados excluidos mediante `PRESENTACION:EXCLUIR` no afectan a la generación.
-- Al dictar una solicitud por voz, preparar el recurso gráfico y asociarlo en el Markdown con su marca adecuada; el docente no tiene que escribirla. No generar ni insertar imágenes sin la petición correspondiente.
+- Al dictar una solicitud por voz, preparar el recurso gráfico y asociarlo en el Markdown con su marca adecuada; el docente no tiene que escribirla. La creación de imágenes didácticas es implícita en el desarrollo y ampliación de temas, conforme al apartado 7.5.
 - La modificación del generador común podría provocar una regeneración única de transición, incluso en temas sin imágenes. Evitarlo en las actualizaciones posteriores mediante huellas estables.
+
+## 7.5. Incorporación sistemática de imágenes didácticas
+
+**Regla obligatoria:** desarrollar todos los temas nuevos y las ampliaciones relevantes de los existentes con apoyo visual didáctico, sin esperar una petición explícita del docente. Esta regla se aplica también a las instrucciones breves o dictadas por voz.
+
+- Identificar los conceptos abstractos, componentes, procesos, relaciones y comparativas que se entiendan mejor visualmente. Crear esquemas, diagramas, ilustraciones e infografías originales y técnicamente correctos, no imágenes meramente decorativas.
+- Procurar entre 3 y 6 imágenes relevantes por tema completo como orientación, o más cuando la complejidad lo justifique. No imponer una cuota que perjudique la claridad. Al ampliar temas existentes, revisar también si faltan apoyos visuales esenciales.
+- Priorizar SVG para esquemas y diagramas por su escalabilidad; usar PNG, JPEG o WebP cuando resulte más adecuado. Mantener estilo coherente, contraste suficiente, textos breves en español, tamaños legibles en proyección y un nivel apropiado para 4.º ESO.
+- Guardar los originales en `temas/tema-NN-.../img/` con nombres descriptivos. Las imágenes exclusivas de actividades permanecerán en `actividades/img/` y no se incorporarán a las presentaciones.
+- Integrar cada imagen del contenido principal mediante texto alternativo descriptivo en Markdown y una marca junto al apartado correspondiente, por ejemplo:
+
+```markdown
+![Esquema de una red local](img/red-local.svg)
+
+<!-- IMAGEN: img/red-local.svg | TITULO: Una red local | POSICION: DESPUES -->
+```
+
+- Comprobar que los archivos existen y que las marcas apuntan a rutas válidas; revisar legibilidad, exactitud, ausencia de recortes y duplicaciones en HTML y PPTX. Utilizar recursos propios o con licencia compatible y atribuir los externos cuando corresponda.
+- Conservar SVG como fuente vectorial. El generador actual puede rasterizarlo a alta resolución para PowerPoint por compatibilidad; no afirmar que el PPTX contiene vectores nativos sin verificarlo.
+- En temas nuevos en revisión, crear las imágenes y sus referencias junto al borrador sin publicar todavía el Markdown oficial. La creación de archivos en `img/` puede activar la Action, pero el borrador no debe convertirse en fuente oficial ni generar su presentación hasta la aprobación expresa.
+- En temas aprobados, incrementar la versión cuando se añadan apoyos visuales y sincronizar automáticamente ambas presentaciones según los apartados 7.1 y 7.2. Verificar manifiesto, versión y archivos publicados; informar si la ejecución falla o queda pendiente.
+- No regenerar presentaciones por imágenes de actividades ni alterar otros temas sin necesidad.
 
 ## 8. Flujo de trabajo para crear o actualizar un tema
 
 1. Leer `AGENTS.md`, `README.md` y los archivos existentes del tema.
 2. Aclarar qué contenido o actividad se desea ampliar o corregir. Si la instrucción es suficiente, actuar sin solicitar confirmaciones innecesarias.
-3. Editar primero el archivo `tema-NN.md`, conservando enlaces y estructura.
+3. Editar el Markdown correspondiente al estado del tema (revisión u oficial), conservando enlaces y estructura. Crear e integrar automáticamente los apoyos visuales didácticos según el apartado 7.5.
 4. Incrementar su versión de forma proporcionada y actualizar la fecha.
 5. **Siempre que se modifica el contenido pedagógico destinado a diapositivas, generar o actualizar automáticamente HTML y PPTX**, aunque no se solicite de manera expresa. Sincronizar versión, fecha y huella. Respetar pestañas nuevas en HTML.
 6. Si se solicita actividad, guardarla en `actividades/`, actualizar `actividades/README.md` y enlazar el índice desde el apartado final «Actividades propuestas» del tema, **nunca** desde «Materiales del tema».
@@ -387,3 +409,4 @@ Cuando se apruebe una nueva preferencia, añadirla a su sección correspondiente
 
 | 1.7.0 | 21/11/2026 | Unificar todos los temas: presentaciones y NotebookLM en Materiales; actividades al final del desarrollo, con enlace a índice propio y archivos completos. |
 | 1.7.1 | 23/11/2026 | Separar estrictamente actividades y presentaciones: no modificar tema-NN.md por nuevas actividades, mantener las imágenes en actividades/img y excluir las actividades de los disparadores y del contenido de diapositivas. |
+| 1.8.0 | 03/12/2026 | Incorporación sistemática de imágenes didácticas, prioridad SVG, integración en Markdown y sincronización HTML/PPTX respetando el flujo de revisión y la separación de actividades. |

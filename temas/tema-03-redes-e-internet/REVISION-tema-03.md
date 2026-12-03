@@ -1,0 +1,205 @@
+# Tema 3. Redes e Internet
+
+**Materia:** Digitalización  
+**Estado:** En revisión
+
+[Volver al índice general](../../README.md)
+
+## Materiales del tema
+
+Las presentaciones HTML y PPTX se incorporarán tras la aprobación del contenido.
+
+## Objetivos de aprendizaje
+
+- Reconocer los elementos de una red y distinguir Internet de la Web.
+- Interpretar direcciones IP y MAC y comprender los protocolos básicos.
+- Identificar las conexiones de un ordenador y realizar comprobaciones sencillas.
+- Comprender la velocidad, la latencia y las medidas básicas de seguridad.
+
+## 1. Qué es una red informática
+
+Una red informática es un conjunto de dispositivos conectados que intercambian información siguiendo reglas comunes. Permite compartir archivos, impresoras, aplicaciones y acceso a Internet. Un teléfono, un ordenador y una televisión conectados al router doméstico forman parte de una red local.
+
+Los datos digitales suelen dividirse en paquetes que contienen información de control y datos. Los equipos receptores procesan esos paquetes para reconstruir la información cuando corresponde.
+
+## 2. Tipos de redes
+
+| Tipo | Alcance habitual | Ejemplo |
+|---|---|---|
+| PAN | Entorno personal | Móvil y auriculares Bluetooth |
+| LAN | Vivienda, aula o edificio | Ordenadores de un aula |
+| WLAN | Red local inalámbrica | Wi-Fi doméstico |
+| MAN | Área metropolitana | Red que conecta edificios de una ciudad |
+| WAN | Grandes distancias | Red entre sedes de distintos países |
+
+Internet es una red mundial de redes interconectadas. Una LAN puede funcionar sin acceso a Internet.
+
+## 3. Topologías de red
+
+La topología describe cómo se conectan los equipos.
+
+- Estrella: los equipos se conectan a un dispositivo central, normalmente un switch.
+- Bus: los equipos comparten un medio común.
+- Anillo: los equipos forman un circuito cerrado.
+- Malla: existen múltiples conexiones y rutas alternativas entre nodos.
+
+En una estrella, si falla un cable solo suele perder conexión el equipo conectado por ese cable; si falla el dispositivo central, puede quedar afectada toda la red.
+
+```text
+              Ordenador A
+                   |
+Ordenador B --- SWITCH --- Ordenador C
+                   |
+                 Router
+```
+
+## 4. Dispositivos de red
+
+| Dispositivo | Función |
+|---|---|
+| Tarjeta de red | Permite conectar un equipo a una red |
+| Switch | Conecta dispositivos de una LAN y reenvía tramas según direcciones MAC |
+| Router | Interconecta redes y encamina paquetes IP |
+| Punto de acceso | Permite conectar dispositivos mediante Wi-Fi a una red |
+| Módem | Adapta señales para el medio de acceso del operador |
+| ONT | Termina la conexión de fibra óptica en redes de acceso ópticas |
+
+Un router doméstico suele integrar varias funciones: router, switch, punto de acceso y, en ocasiones, ONT o módem.
+
+```text
+PC -- Ethernet --+
+                  +-- Router -- ONT -- Operador -- Internet
+Móvil -- Wi-Fi ---+
+```
+
+## 5. Conexiones cableadas e inalámbricas
+
+| Tecnología | Medio | Uso |
+|---|---|---|
+| Ethernet | Cable de cobre o fibra | Redes locales |
+| Fibra óptica | Pulsos de luz | Acceso a Internet y enlaces de gran capacidad |
+| Wi-Fi | Ondas de radio | Redes locales inalámbricas |
+| Bluetooth | Ondas de radio | Periféricos cercanos |
+| 4G/5G | Ondas de radio | Conexión móvil mediante operador |
+
+Una conexión Ethernet suele ofrecer estabilidad; Wi-Fi permite movilidad, pero puede sufrir interferencias y obstáculos. Wi-Fi no es sinónimo de Internet: podemos conectarnos a un punto de acceso que no tenga salida a Internet.
+
+## 6. Direcciones IP y MAC
+
+La dirección IP identifica una interfaz en una red IP y permite encaminar paquetes. IPv4 utiliza 32 bits (por ejemplo, 192.168.1.25) e IPv6 utiliza 128 bits (por ejemplo, 2001:db8::25).
+
+Las direcciones IPv4 privadas incluyen rangos como 192.168.0.0/16, 10.0.0.0/8 y 172.16.0.0/12. No se encaminan directamente por Internet. En muchos hogares, el router utiliza NAT para permitir que varios equipos compartan una dirección IPv4 pública.
+
+La máscara o prefijo indica qué parte de la IP identifica la red. Con 192.168.1.25/24, la red es 192.168.1.0/24. La puerta de enlace permite alcanzar otras redes; podría ser 192.168.1.1.
+
+La MAC identifica una interfaz en el enlace local, normalmente mediante 48 bits escritos en hexadecimal, como 02:11:22:33:44:55. Puede cambiarse o aleatorizarse por privacidad. No es una dirección que acompañe al paquete por toda Internet.
+
+## 7. Protocolos de comunicación
+
+Un protocolo establece reglas para que los dispositivos puedan comunicarse.
+
+| Protocolo | Función |
+|---|---|
+| IP | Direccionamiento y encaminamiento de paquetes |
+| TCP | Transporte fiable y ordenado de datos |
+| UDP | Transporte de datagramas sin garantizar entrega ni orden |
+| HTTP | Intercambio de recursos web |
+| HTTPS | HTTP protegido mediante TLS |
+| ICMP | Mensajes de control y diagnóstico de IP |
+
+TCP puede retransmitir datos perdidos. UDP tiene menos mecanismos incorporados; algunas aplicaciones implementan sus propios mecanismos de fiabilidad. HTTP/3 utiliza QUIC sobre UDP.
+
+Las aplicaciones suelen utilizar puertos: HTTPS emplea habitualmente el 443 y HTTP el 80. Un puerto lógico no es un conector físico.
+
+## 8. DNS y DHCP
+
+DNS traduce nombres de dominio en información como direcciones IP. Permite usar example.com en lugar de memorizar direcciones numéricas.
+
+DHCP proporciona automáticamente parámetros de red a un equipo, como una dirección IPv4, máscara, puerta de enlace y servidores DNS. En IPv6 también existen mecanismos de autoconfiguración como SLAAC.
+
+DNS no asigna la IP local al ordenador y DHCP no traduce los nombres de las páginas web.
+
+## 9. Qué es Internet y cómo funciona
+
+Internet conecta redes de hogares, centros educativos, empresas y operadores mediante routers y enlaces de comunicación.
+
+Cuando abrimos una página HTTPS, de forma simplificada:
+
+1. El navegador obtiene la dirección del servidor mediante DNS, si no la tiene almacenada.
+2. El equipo envía paquetes hacia el destino, a través de su red y, si es necesario, de la puerta de enlace.
+3. Los routers encaminan los paquetes entre redes.
+4. El navegador establece una comunicación protegida mediante TLS y solicita los recursos web.
+5. El servidor responde y el navegador interpreta HTML, CSS, JavaScript e imágenes.
+
+```text
+Navegador -> Router -> Red del operador -> Internet -> Servidor
+          <-             Respuesta web               <-
+```
+
+## 10. Internet y la Web
+
+Internet es la infraestructura y el conjunto de redes interconectadas. La World Wide Web es uno de los servicios que funcionan sobre Internet. El correo electrónico, las llamadas por Internet y otros servicios pueden utilizar protocolos distintos de HTTP.
+
+Una URL como https://example.com/cursos contiene un esquema (https), un nombre de dominio (example.com) y una ruta (/cursos).
+
+Un navegador interpreta recursos web; un buscador ayuda a encontrar información. No son lo mismo.
+
+## 11. Velocidad, ancho de banda y latencia
+
+- Ancho de banda: capacidad de transmisión de un enlace, expresada normalmente en bit/s.
+- Rendimiento efectivo: cantidad de datos realmente transferida por unidad de tiempo.
+- Latencia: tiempo que tarda la información en desplazarse; ping mide el tiempo de ida y vuelta aproximado.
+- Pérdida de paquetes: proporción de paquetes que no llegan a su destino.
+
+Un byte contiene 8 bits. Una conexión de 100 Mbit/s equivale a un máximo teórico de 12,5 MB/s. Descargar 100 MB requeriría al menos unos 8 segundos a ese ritmo, sin contar sobrecargas ni otras limitaciones.
+
+Una conexión rápida puede tener una latencia elevada. En videollamadas y juegos interactivos importan tanto el retardo como la estabilidad.
+
+## 12. Seguridad básica en redes
+
+- Utilizar WPA2 o WPA3 según los dispositivos disponibles y contraseñas robustas.
+- Cambiar las credenciales de administración predeterminadas del router y mantenerlo actualizado.
+- Utilizar HTTPS, sin confundir el cifrado con una garantía de que una web sea legítima.
+- Evitar compartir datos sensibles en redes desconocidas y comprobar los nombres de dominio.
+- Mantener el sistema actualizado y el cortafuegos activo.
+- Realizar diagnósticos únicamente en equipos y redes autorizados.
+
+## 13. Actividades propuestas
+
+**[Abrir el índice de actividades del tema](actividades/README.md)**
+
+## 14. Preguntas de repaso
+
+1. ¿Puede una LAN funcionar sin Internet?
+2. ¿En qué se diferencian router y switch?
+3. ¿Qué diferencia hay entre Wi-Fi e Internet?
+4. ¿Qué función tiene una dirección IP? ¿Y una MAC?
+5. ¿Para qué sirven DNS y DHCP?
+6. ¿Qué diferencia existe entre TCP y UDP?
+7. ¿Qué significa HTTPS?
+8. ¿Qué ocurre al abrir una página web?
+9. ¿Cuántos MB/s teóricos equivalen a 200 Mbit/s?
+10. ¿Por qué una conexión con gran ancho de banda puede resultar lenta en un videojuego?
+
+## 15. Glosario
+
+| Término | Significado |
+|---|---|
+| LAN | Red de área local |
+| WAN | Red de área extensa |
+| IP | Protocolo de Internet y, según contexto, dirección asociada |
+| MAC | Dirección de control de acceso al medio |
+| DNS | Sistema de nombres de dominio |
+| DHCP | Protocolo de configuración dinámica |
+| NAT | Traducción de direcciones de red |
+| TLS | Protocolo de protección criptográfica de comunicaciones |
+| Latencia | Retardo de comunicación |
+| Paquete | Unidad de información transmitida a nivel de red |
+
+---
+
+## Control de versiones
+
+- **Versión del contenido:** 1.0.0
+- **Última actualización:** 03/12/2026
+- **Estado:** En revisión

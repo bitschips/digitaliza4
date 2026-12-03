@@ -9,6 +9,7 @@
 
 - **[Presentación HTML — abrir en el navegador](https://htmlpreview.github.io/?https://github.com/bitschips/digitaliza4/blob/main/temas/tema-03-redes-e-internet/presentaciones/tema-03.html)**
 - **[Presentación PPTX — descargar](presentaciones/tema-03-redes-e-internet.pptx)**
+- **[Presentación NotebookLM — descargar](https://notebooklm.link.google/tPUbgVMdfSu7)**
 
 ## Objetivos de aprendizaje
 

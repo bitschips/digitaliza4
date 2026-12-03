@@ -14,6 +14,7 @@
 ## Objetivos de aprendizaje
 
 - Reconocer los elementos de una red y distinguir Internet de la Web.
+- Identificar dispositivos conectados de una vivienda y comprender el Internet de las Cosas (IoT).
 - Interpretar direcciones IP y MAC y comprender los protocolos básicos.
 - Identificar las conexiones de un ordenador y realizar comprobaciones sencillas.
 - Comprender la velocidad, la latencia y las medidas básicas de seguridad.
@@ -39,6 +40,35 @@ Los datos digitales suelen dividirse en paquetes que contienen información de c
 | WAN | Grandes distancias | Red entre sedes de distintos países |
 
 Internet es una red mundial de redes interconectadas. Una LAN puede funcionar sin acceso a Internet.
+
+### 2.1. La red doméstica y el Internet de las Cosas (IoT)
+
+Una red local doméstica no está formada únicamente por ordenadores y móviles. También conecta impresoras Wi-Fi y numerosos objetos inteligentes que intercambian información.
+
+**IoT (Internet of Things, Internet de las Cosas)** es el conjunto de objetos físicos conectados que pueden recoger datos, comunicarlos, recibir órdenes o actuar de forma automática.
+
+| Dispositivo | Función |
+|---|---|
+| Sensor de temperatura | Mide la temperatura de una habitación |
+| Sensor de puerta o ventana | Detecta si se abre o se cierra |
+| Cámara y alarma | Vigilan y avisan de incidencias |
+| Altavoz inteligente | Recibe órdenes de voz y reproduce sonido |
+| Bombilla y enchufe inteligente | Permiten controlar luces y aparatos |
+| Termostato inteligente | Regula la calefacción |
+| Robot aspirador | Permite programar la limpieza |
+| Smart TV e impresora Wi-Fi | Comparten contenidos o servicios en la red |
+
+Los sensores recogen información y los actuadores realizan acciones. Por ejemplo, un sensor detecta que una habitación está fría y un controlador ordena al sistema de calefacción que se encienda.
+
+Muchos dispositivos utilizan Wi-Fi; otros emplean Bluetooth, Zigbee o Thread y pueden comunicarse mediante una pasarela o concentrador conectado a la red doméstica. No todos necesitan conectarse directamente a Internet: algunas automatizaciones funcionan localmente, mientras que otras dependen de servicios en la nube.
+
+**Ejemplo de automatización:** sensor de puerta → controlador → aviso al móvil. Otro ejemplo: sensor de temperatura → controlador → termostato.
+
+![Red doméstica con router, sensores, cámara, altavoz, impresora, bombilla, televisor, robot aspirador, móvil y portátil](img/red-domestica-iot.svg)
+
+<!-- IMAGEN: img/red-domestica-iot.svg | TITULO: Una casa conectada: red doméstica e IoT | POSICION: DESPUES -->
+
+Los dispositivos conectados pueden mejorar la comodidad, la seguridad y la eficiencia energética, pero también plantean riesgos de privacidad. Conviene mantenerlos actualizados, cambiar las contraseñas predeterminadas, revisar sus permisos y, si el router lo permite, separarlos en una red específica para IoT.
 
 ## 3. Topologías de red
 
@@ -211,10 +241,13 @@ Una conexión rápida puede tener una latencia elevada. En videollamadas y juego
 9. ¿Cuántos MB/s teóricos equivalen a 200 Mbit/s?
 10. ¿Por qué una conexión con gran ancho de banda puede resultar lenta en un videojuego?
 
+11. ¿Qué significa IoT? Enumera cinco dispositivos de una casa conectada y describe una automatización.
+
 ## 15. Glosario
 
 | Término | Significado |
 |---|---|
+| IoT | Internet de las Cosas: objetos conectados que intercambian información |
 | LAN | Red de área local |
 | WAN | Red de área extensa |
 | IP | Protocolo de Internet y, según contexto, dirección asociada |
@@ -230,6 +263,6 @@ Una conexión rápida puede tener una latencia elevada. En videollamadas y juego
 
 ## Control de versiones
 
-- **Versión del contenido:** 1.1.0
+- **Versión del contenido:** 1.2.0
 - **Última actualización:** 03/12/2026
 - **Estado:** Publicado

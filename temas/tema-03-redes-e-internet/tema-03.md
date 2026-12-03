@@ -23,6 +23,10 @@ Una red informática es un conjunto de dispositivos conectados que intercambian 
 
 Los datos digitales suelen dividirse en paquetes que contienen información de control y datos. Los equipos receptores procesan esos paquetes para reconstruir la información cuando corresponde.
 
+![Una red local](img/red-local.svg)
+
+<!-- IMAGEN: img/red-local.svg | TITULO: Una red local | POSICION: DESPUES -->
+
 ## 2. Tipos de redes
 
 | Tipo | Alcance habitual | Ejemplo |
@@ -54,6 +58,10 @@ Ordenador B --- SWITCH --- Ordenador C
                  Router
 ```
 
+![Topologías de red](img/topologias.svg)
+
+<!-- IMAGEN: img/topologias.svg | TITULO: Topologías de red | POSICION: DESPUES -->
+
 ## 4. Dispositivos de red
 
 | Dispositivo | Función |
@@ -73,6 +81,10 @@ PC -- Ethernet --+
 Móvil -- Wi-Fi ---+
 ```
 
+![Router y switch](img/router-switch.svg)
+
+<!-- IMAGEN: img/router-switch.svg | TITULO: Router y switch | POSICION: DESPUES -->
+
 ## 5. Conexiones cableadas e inalámbricas
 
 | Tecnología | Medio | Uso |
@@ -84,6 +96,10 @@ Móvil -- Wi-Fi ---+
 | 4G/5G | Ondas de radio | Conexión móvil mediante operador |
 
 Una conexión Ethernet suele ofrecer estabilidad; Wi-Fi permite movilidad, pero puede sufrir interferencias y obstáculos. Wi-Fi no es sinónimo de Internet: podemos conectarnos a un punto de acceso que no tenga salida a Internet.
+
+![Ethernet y Wi-Fi](img/cable-wifi.svg)
+
+<!-- IMAGEN: img/cable-wifi.svg | TITULO: Ethernet y Wi-Fi | POSICION: DESPUES -->
 
 ## 6. Direcciones IP y MAC
 
@@ -120,6 +136,10 @@ DHCP proporciona automáticamente parámetros de red a un equipo, como una direc
 
 DNS no asigna la IP local al ordenador y DHCP no traduce los nombres de las páginas web.
 
+![Cómo funciona DNS](img/dns-ip.svg)
+
+<!-- IMAGEN: img/dns-ip.svg | TITULO: Cómo funciona DNS | POSICION: DESPUES -->
+
 ## 9. Qué es Internet y cómo funciona
 
 Internet conecta redes de hogares, centros educativos, empresas y operadores mediante routers y enlaces de comunicación.
@@ -136,6 +156,10 @@ Cuando abrimos una página HTTPS, de forma simplificada:
 Navegador -> Router -> Red del operador -> Internet -> Servidor
           <-             Respuesta web               <-
 ```
+
+![El viaje de una petición web](img/viaje-paquetes.svg)
+
+<!-- IMAGEN: img/viaje-paquetes.svg | TITULO: El viaje de una petición web | POSICION: DESPUES -->
 
 ## 10. Internet y la Web
 
@@ -164,6 +188,10 @@ Una conexión rápida puede tener una latencia elevada. En videollamadas y juego
 - Evitar compartir datos sensibles en redes desconocidas y comprobar los nombres de dominio.
 - Mantener el sistema actualizado y el cortafuegos activo.
 - Realizar diagnósticos únicamente en equipos y redes autorizados.
+
+![Seguridad en redes](img/seguridad-red.svg)
+
+<!-- IMAGEN: img/seguridad-red.svg | TITULO: Seguridad en redes | POSICION: DESPUES -->
 
 ## 13. Actividades propuestas
 
@@ -201,6 +229,6 @@ Una conexión rápida puede tener una latencia elevada. En videollamadas y juego
 
 ## Control de versiones
 
-- **Versión del contenido:** 1.0.1
+- **Versión del contenido:** 1.1.0
 - **Última actualización:** 03/12/2026
 - **Estado:** Publicado

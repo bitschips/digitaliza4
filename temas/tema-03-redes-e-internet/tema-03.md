@@ -82,6 +82,24 @@ Wi-Fi, Bluetooth y telefonía móvil utilizan **radiación no ionizante**: sus f
 
 A intensidades suficientemente elevadas, las radiofrecuencias pueden calentar los tejidos. Los límites de exposición buscan proteger frente a efectos adversos establecidos. Las fuentes sanitarias consultadas no han demostrado una relación causal entre efectos adversos y el uso de tecnologías inalámbricas dentro de los límites establecidos; la investigación continúa. **Emitir radiación no implica por sí solo causar daño.**
 
+#### Móviles y cáncer: dos noticias en su contexto
+
+Las noticias científicas deben leerse teniendo en cuenta su fecha, el tipo de estudio y los límites de sus conclusiones.
+
+| Fecha y fuente | Qué comunicó | Cómo interpretarlo |
+|---|---|---|
+| **31/05/2011 — IARC, agencia de investigación del cáncer de la OMS** | Clasificó los campos electromagnéticos de radiofrecuencia como **posiblemente cancerígenos para los humanos (grupo 2B)**, con evidencia limitada sobre gliomas y neurinomas del acústico entre usuarios de teléfonos inalámbricos. | Existía una sospecha que justificaba seguir investigando. La clasificación no demostraba que usar el móvil causara cáncer ni cuantificaba el riesgo de un usuario. |
+| **11/03/2024 — IARC: estudio COSMOS** | En una cohorte de más de **250.000 personas**, con una mediana de seguimiento superior a siete años, quienes acumulaban más horas de llamadas no presentaron mayor riesgo de los tumores estudiados: glioma, meningioma y neurinoma del acústico. | Los resultados no apoyaron una asociación entre el uso del móvil y esos tumores en las condiciones estudiadas. Un estudio por sí solo no demuestra un riesgo cero ni cambia automáticamente una clasificación de la IARC. |
+
+**Lecturas y fuentes originales:**
+
+- [Noticia de RTVE de 2011: clasificación de los móviles como posiblemente cancerígenos](https://www.rtve.es/noticias/20110531/oms-advierte-uso-moviles-posiblemente-cancerigeno-para-hombre/436020.shtml).
+- [Comunicado original IARC/OMS del 31/05/2011 (PDF, en inglés)](https://www.iarc.who.int/wp-content/uploads/2018/07/pr208_E.pdf).
+- [Noticia de la IARC del 11/03/2024: resultados del estudio COSMOS (en inglés)](https://www.iarc.who.int/news-events/mobile-phone-use-and-brain-tumour-risk-cosmos-a-prospective-cohort-study/).
+- [Artículo científico COSMOS publicado en 2024](https://doi.org/10.1016/j.envint.2024.108552).
+
+**Idea clave:** «posiblemente cancerígeno» expresa el grado de evidencia de un posible peligro; no es una probabilidad de desarrollar cáncer. Para valorar una noticia, hay que contrastar su titular con la fuente original y con los estudios posteriores.
+
 #### Potencia emitida y exposición
 
 La **potencia de transmisión** es la energía emitida por segundo, en vatios (W) o milivatios (mW): 1 W = 1.000 mW. No es lo mismo que el consumo eléctrico del aparato.
@@ -316,6 +334,6 @@ Una conexión rápida puede tener una latencia elevada. En videollamadas y juego
 
 ## Control de versiones
 
-- **Versión del contenido:** 1.3.0
+- **Versión del contenido:** 1.4.0
 - **Última actualización:** 11/12/2026
 - **Estado:** Publicado

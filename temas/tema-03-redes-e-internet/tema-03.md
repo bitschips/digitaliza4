@@ -332,8 +332,24 @@ Una conexión rápida puede tener una latencia elevada. En videollamadas y juego
 
 ---
 
+<!-- PRESENTACION:EXCLUIR -->
+
+## 16. Ideas opcionales para desarrollar más adelante
+
+**Referencia docente:** propuestas relacionadas con el apartado 2.2 sobre radiaciones y comunicaciones inalámbricas. Esta lista queda fuera de las presentaciones HTML y PPTX; se conserva para futuras ampliaciones.
+
+1. **Cómo viaja la información por ondas.** Comparar radio, Wi-Fi, Bluetooth y telefonía móvil: qué tienen en común y qué cambia entre sus usos y formas de transmitir información.
+2. **Radiación ionizante y no ionizante.** Ampliar la comparación entre ondas de radio y rayos X, con un esquema del espectro electromagnético y sus diferencias.
+3. **Verificación de noticias sobre salud y tecnología.** Trabajar la diferencia entre sospecha, asociación estadística y causalidad; contrastar titulares con fuentes originales y estudios posteriores, tomando como referencia las noticias del apartado 2.2.
+4. **Privacidad y geolocalización.** Investigar cómo se estima la ubicación mediante GPS, redes Wi-Fi y antenas móviles, y revisar los permisos de ubicación de las aplicaciones.
+5. **Práctica de cobertura Wi-Fi.** Comparar la señal a distintas distancias y con paredes de por medio, registrando observaciones. Distinguir cobertura y exposición: las barras de señal no miden el riesgo para la salud.
+
+**Prioridad sugerida:** comenzar por la práctica de cobertura y la verificación de noticias. Son ideas pendientes, no actividades desarrolladas ni contenidos incorporados a las diapositivas.
+
+<!-- PRESENTACION:FIN_EXCLUSION -->
+
 ## Control de versiones
 
-- **Versión del contenido:** 1.4.0
+- **Versión del contenido:** 1.5.0
 - **Última actualización:** 11/12/2026
 - **Estado:** Publicado

@@ -70,6 +70,55 @@ Muchos dispositivos utilizan Wi-Fi; otros emplean Bluetooth, Zigbee o Thread y p
 
 Los dispositivos conectados pueden mejorar la comodidad, la seguridad y la eficiencia energética, pero también plantean riesgos de privacidad. Conviene mantenerlos actualizados, cambiar las contraseñas predeterminadas, revisar sus permisos y, si el router lo permite, separarlos en una red específica para IoT.
 
+### 2.2. Radiaciones electromagnéticas y uso prudente de dispositivos
+
+Los móviles, las tabletas y los ordenadores emiten ondas de radio cuando transmiten mediante Wi-Fi, Bluetooth o redes móviles. El router también transmite. La emisión depende de las conexiones activas y del tráfico; no todos los dispositivos emiten siempre con la misma potencia.
+
+#### Qué es la radiación electromagnética
+
+Es energía que se propaga mediante campos eléctricos y magnéticos. Incluye ondas de radio, luz visible y rayos X, entre otras radiaciones. La **frecuencia**, medida en hercios (Hz), indica las oscilaciones por segundo.
+
+Wi-Fi, Bluetooth y telefonía móvil utilizan **radiación no ionizante**: sus fotones no tienen energía suficiente para ionizar átomos. Los rayos X son ionizantes. La frecuencia y la potencia son magnitudes diferentes: más GHz no significa automáticamente más potencia ni más peligro.
+
+A intensidades suficientemente elevadas, las radiofrecuencias pueden calentar los tejidos. Los límites de exposición buscan proteger frente a efectos adversos establecidos. Las fuentes sanitarias consultadas no han demostrado una relación causal entre efectos adversos y el uso de tecnologías inalámbricas dentro de los límites establecidos; la investigación continúa. **Emitir radiación no implica por sí solo causar daño.**
+
+#### Potencia emitida y exposición
+
+La **potencia de transmisión** es la energía emitida por segundo, en vatios (W) o milivatios (mW): 1 W = 1.000 mW. No es lo mismo que el consumo eléctrico del aparato.
+
+La exposición depende de la potencia, la distancia, el tiempo de transmisión y las condiciones de uso. Un móvil puede aumentar su potencia cuando tiene mala cobertura. Alejar el emisor del cuerpo suele reducir la exposición; junto a una antena no debe aplicarse sin más una fórmula simple de distancia.
+
+#### SAR: tasa de absorción específica
+
+La **SAR** (Specific Absorption Rate), o tasa de absorción específica, mide la potencia de radiofrecuencia absorbida por unidad de masa de tejido y se expresa en **W/kg**. Es una tasa, no un porcentaje ni una dosis acumulada.
+
+En el marco europeo, el límite local para cabeza y tronco es **2 W/kg, promediado sobre 10 g de tejido**. No debe confundirse con límites de otras regiones que utilizan condiciones distintas.
+
+El fabricante publica los valores SAR en la documentación del modelo, su web o la información reglamentaria del dispositivo; no tienen por qué estar impresos en su carcasa. Puede haber valores distintos para cabeza, cuerpo y extremidades.
+
+El SAR declarado corresponde a pruebas normalizadas en condiciones de máxima emisión. **No indica la exposición real en todo momento ni permite ordenar por sí solo los móviles de más a menos seguros.** Para comparar modelos hay que revisar la misma región, zona corporal y condiciones de ensayo, incluida la separación de prueba.
+
+#### Precauciones prácticas
+
+- Respetar las instrucciones del fabricante, incluidas las distancias de uso indicadas.
+- Para reducir la exposición de la cabeza en llamadas largas, usar altavoz o auriculares con cable y mantener el móvil separado del cuerpo.
+- Preferir llamadas con buena cobertura: una conexión deficiente puede aumentar la potencia de transmisión.
+- Cuando resulte práctico, utilizar Ethernet en equipos fijos y desactivar las conexiones inalámbricas que no se necesiten.
+- Situar el router sin contacto directo con el cuerpo y siguiendo sus instrucciones. No existe una distancia universal que separe un uso seguro de uno peligroso.
+- Si se activa el modo avión para desconectar, comprobar Wi-Fi y Bluetooth: pueden permanecer activos o reactivarse.
+- Consultar fuentes sanitarias y técnicas fiables antes de comprar productos que prometen bloquear la radiación.
+
+Estas medidas permiten reducir la exposición de forma voluntaria; no significan que el uso habitual de equipos conformes haya demostrado causar daño. La prudencia consiste en comprender las magnitudes y utilizar correctamente los aparatos.
+
+![Diferencias entre potencia emitida y SAR, con medidas para reducir la exposición](img/radiofrecuencias-potencia-sar.svg)
+
+<!-- IMAGEN: img/radiofrecuencias-potencia-sar.svg | TITULO: Radiofrecuencias: potencia, SAR y uso prudente | POSICION: DESPUES -->
+
+**Fuentes de consulta:**
+- [OMS: redes móviles y salud](https://www.who.int/news-room/questions-and-answers/item/radiation-5g-mobile-networks-and-health).
+- [ICNIRP: telefonía móvil, potencia y absorción](https://www.icnirp.org/en/applications/mobile-%20phones/index.html).
+- [Servicio Público Federal de Salud de Bélgica: regulación y SAR](https://www.health.belgium.be/en/professionals/enterprises/environment/mobile-phones-regulations-standards).
+
 ## 3. Topologías de red
 
 La topología describe cómo se conectan los equipos.
@@ -243,10 +292,14 @@ Una conexión rápida puede tener una latencia elevada. En videollamadas y juego
 
 11. ¿Qué significa IoT? Enumera cinco dispositivos de una casa conectada y describe una automatización.
 
+12. ¿Qué diferencia hay entre potencia emitida y SAR? ¿Por qué un SAR máximo menor no garantiza menor exposición en cualquier situación?
+
 ## 15. Glosario
 
 | Término | Significado |
 |---|---|
+| SAR | Tasa de absorción específica, medida en W/kg |
+| Radiofrecuencia | Parte del espectro electromagnético utilizada en comunicaciones inalámbricas |
 | IoT | Internet de las Cosas: objetos conectados que intercambian información |
 | LAN | Red de área local |
 | WAN | Red de área extensa |
@@ -263,6 +316,6 @@ Una conexión rápida puede tener una latencia elevada. En videollamadas y juego
 
 ## Control de versiones
 
-- **Versión del contenido:** 1.2.0
-- **Última actualización:** 03/12/2026
+- **Versión del contenido:** 1.3.0
+- **Última actualización:** 11/12/2026
 - **Estado:** Publicado
